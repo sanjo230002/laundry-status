@@ -33,7 +33,7 @@ DEFAULT_CHANNEL_ID = 99024
 CHANNEL_ID = int(os.getenv("AMBIENT_CHANNEL_ID", str(DEFAULT_CHANNEL_ID)))
 
 # Ambient の Read Key（読み取り権限のキー）
-READ_KEY = "451c5d2041675d26"
+READ_KEY = os.getenv("AMBIENT_READ_KEY", "")
 AMBIENT_BASE_URL = os.getenv("AMBIENT_BASE_URL", "http://ambidata.io")
 
 # Ambient のデータ取得 API エンドポイント
